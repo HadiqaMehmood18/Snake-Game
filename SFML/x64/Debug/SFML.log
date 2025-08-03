@@ -1,0 +1,47 @@
+﻿  main.cpp
+C:\Users\PMLS\source\repos\SFML\main.cpp(29,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(57,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(57,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(99,64): warning C4244: '=': conversion from 'int' to 'T', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(99,64): warning C4244:         with
+C:\Users\PMLS\source\repos\SFML\main.cpp(99,64): warning C4244:         [
+C:\Users\PMLS\source\repos\SFML\main.cpp(99,64): warning C4244:             T=float
+C:\Users\PMLS\source\repos\SFML\main.cpp(99,64): warning C4244:         ]
+C:\Users\PMLS\source\repos\SFML\main.cpp(101,64): warning C4244: '=': conversion from 'int' to 'T', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(101,64): warning C4244:         with
+C:\Users\PMLS\source\repos\SFML\main.cpp(101,64): warning C4244:         [
+C:\Users\PMLS\source\repos\SFML\main.cpp(101,64): warning C4244:             T=float
+C:\Users\PMLS\source\repos\SFML\main.cpp(101,64): warning C4244:         ]
+C:\Users\PMLS\source\repos\SFML\main.cpp(192,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(192,32): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(311,35): warning C4244: 'argument': conversion from 'size_t' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(496,17): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(514,55): warning C4244: '=': conversion from 'const int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(577,18): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(577,18): warning C4244:         with
+C:\Users\PMLS\source\repos\SFML\main.cpp(577,18): warning C4244:         [
+C:\Users\PMLS\source\repos\SFML\main.cpp(577,18): warning C4244:             T=unsigned int
+C:\Users\PMLS\source\repos\SFML\main.cpp(577,18): warning C4244:         ]
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,54): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,54): warning C4244:         with
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,54): warning C4244:         [
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,54): warning C4244:             T=float
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,54): warning C4244:         ]
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,41): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,41): warning C4244:         with
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,41): warning C4244:         [
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,41): warning C4244:             T=float
+C:\Users\PMLS\source\repos\SFML\main.cpp(581,41): warning C4244:         ]
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,47): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,47): warning C4244:         with
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,47): warning C4244:         [
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,47): warning C4244:             T=float
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,47): warning C4244:         ]
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,36): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,36): warning C4244:         with
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,36): warning C4244:         [
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,36): warning C4244:             T=float
+C:\Users\PMLS\source\repos\SFML\main.cpp(961,36): warning C4244:         ]
+C:\Users\PMLS\source\repos\SFML\main.cpp(977,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\PMLS\source\repos\SFML\main.cpp(977,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  SFML.vcxproj -> C:\Users\PMLS\source\repos\SFML\x64\Debug\SFML.exe
